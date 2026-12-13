@@ -1,6 +1,13 @@
 # ateliers-ai-skills
 
-Ateliers-Dev の共通作業に使う AI Skill を管理します。
+> [!IMPORTANT]
+> **運用終了・アーカイブ方針（2026-12-13）**
+>
+> yuu-hub は必須 Skill への依存を廃止し、AGENTS.md・Policy・Workflow を中心とする運用へ移行しました。廃止済み Skill がローカルチェックアウトから再適用された事象も踏まえ、本リポジトリの現役運用を終了し、知見と履歴の保存を目的としてアーカイブします。原因は未特定です。詳細は [運用終了とアーカイブの判断記録](docs/archive-rationale.md) を参照してください。
+>
+> 以下の内容は旧運用の歴史資料であり、現在の導入・利用を推奨するものではありません。
+
+Ateliers-Dev の共通作業に使っていた AI Skill を保存しています。
 
 ## 収録 Skill
 
